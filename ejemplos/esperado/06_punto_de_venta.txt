@@ -1,0 +1,21 @@
+=== Mini punto de venta ===
+------ Catálogo ------
+  1. Pan ... $1.50
+  2. Leche ... $2.00
+  3. Huevos ... $3.75
+  4. Café ... $4.50
+  5. Azúcar ... $1.80
+  0. Terminar la compra
+----------------------
+Número del producto (0 para terminar):   + Pan agregado. Total parcial: $1.50
+Número del producto (0 para terminar):   + Café agregado. Total parcial: $6.00
+Número del producto (0 para terminar):   Ese producto no existe. Elija del 1 al 5.
+Número del producto (0 para terminar):   + Huevos agregado. Total parcial: $9.75
+Número del producto (0 para terminar):   + Pan agregado. Total parcial: $11.25
+Número del producto (0 para terminar): Epa, eso no es un número entero. Intenta otra vez: 
+======= Factura =======
+  2 x Pan = $3.00
+  1 x Huevos = $3.75
+  1 x Café = $4.50
+Total a pagar: $11.25
+¡Gracias por su compra!

@@ -1,0 +1,2 @@
+=== Control de acceso al evento ===
+Nombre del invitado: Acceso permitido. Su asiento es el número 4.

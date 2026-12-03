@@ -1,0 +1,106 @@
+// ============================================================
+// 7. Cajero automático (ATM)
+//
+// 1. Autenticación: pide un PIN de 4 dígitos (1234). Hay 3
+//    intentos; si se acaban, la cuenta se bloquea y el programa
+//    termina.
+// 2. Menú en un ciclo: 1) consultar saldo, 2) depositar,
+//    3) retirar, 4) salir.
+// 3. Reglas: el saldo empieza en $1,000.00; no se puede depositar
+//    ni retirar 0 o menos; no se puede retirar más del saldo.
+// ============================================================
+
+pichirre PIN_CORRECTO = 1234;
+pichirre MAX_INTENTOS = 3;
+
+vaina saldo: quebrao = 1000.00;
+
+// ---------------------------------------------- autenticación
+// Devuelve chevere si el usuario escribió bien el PIN a tiempo.
+chamba autenticar(): si_o_no {
+    vaina intentos = 0;
+    mientras (intentos < MAX_INTENTOS) {
+        suelta_pegao("Ingrese su PIN de 4 dígitos: ");
+        vaina pin: ta_completo;
+        agarra(pin);
+        intentos += 1;
+        si (pin < 1000 o pin > 9999) {
+            suelta("  El PIN debe tener exactamente 4 dígitos.");
+        } sino si (pin == PIN_CORRECTO) {
+            devuelve chevere;
+        } sino {
+            suelta("  PIN incorrecto.");
+        }
+        si (intentos < MAX_INTENTOS) {
+            suelta("  Le quedan ", MAX_INTENTOS - intentos, " intento(s).");
+        }
+    }
+    devuelve nada_que_ver;
+}
+
+// ------------------------------------------------- operaciones
+chamba mostrar_menu() {
+    suelta();
+    suelta("========= MENÚ =========");
+    suelta("1. Consultar saldo");
+    suelta("2. Depositar dinero");
+    suelta("3. Retirar dinero");
+    suelta("4. Salir");
+    suelta_pegao("Elija una opción: ");
+}
+
+chamba consultar() {
+    suelta("Su saldo actual es: ", plata(saldo));
+}
+
+chamba depositar() {
+    vaina monto: quebrao;
+    suelta_pegao("Monto a depositar: ");
+    agarra(monto);
+    si (monto <= 0) {
+        suelta("Error: el depósito tiene que ser mayor que cero.");
+        devuelve;
+    }
+    saldo += monto;
+    suelta("Depósito exitoso. Nuevo saldo: ", plata(saldo));
+}
+
+chamba retirar() {
+    vaina monto: quebrao;
+    suelta_pegao("Monto a retirar: ");
+    agarra(monto);
+    si (monto <= 0) {
+        suelta("Error: el retiro tiene que ser mayor que cero.");
+    } sino si (monto > saldo) {
+        suelta("Error: fondos insuficientes. Su saldo es ", plata(saldo), ".");
+    } sino {
+        saldo -= monto;
+        suelta("Retire su dinero. Nuevo saldo: ", plata(saldo));
+    }
+}
+
+// ------------------------------------------- programa principal
+suelta("=== Cajero Automático Arepascript ===");
+
+si (no autenticar()) {
+    suelta("Cuenta bloqueada: se acabaron los ", MAX_INTENTOS, " intentos.");
+    chao;
+}
+
+suelta("¡Bienvenido!");
+vaina opcion = 0;
+mientras (opcion != 4) {
+    mostrar_menu();
+    agarra(opcion);
+    si (opcion == 1) {
+        consultar();
+    } sino si (opcion == 2) {
+        depositar();
+    } sino si (opcion == 3) {
+        retirar();
+    } sino si (opcion == 4) {
+        suelta("Gracias por usar el cajero. ¡Chao, pana!");
+    } sino {
+        suelta("Opción no válida: elija del 1 al 4.");
+    }
+}

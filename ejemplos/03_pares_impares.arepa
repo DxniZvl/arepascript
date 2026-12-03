@@ -1,0 +1,35 @@
+// ============================================================
+// 3. Clasificador de pares e impares
+//
+// Pide 8 números enteros y los guarda en un arreglo. Después lo
+// recorre para contar cuántos son pares y cuántos impares, y
+// suma solamente los pares.
+// ============================================================
+
+pichirre CANTIDAD = 8;
+
+vaina numeros: ta_completo[CANTIDAD];
+vaina pares = 0;
+vaina impares = 0;
+vaina suma_pares = 0;
+
+suelta("=== Clasificador de pares e impares ===");
+pa i desde 0 hasta CANTIDAD - 1 {
+    suelta_pegao("Número ", i + 1, " de ", CANTIDAD, ": ");
+    agarra(numeros[i]);
+}
+
+pa i desde 0 hasta CANTIDAD - 1 {
+    si (numeros[i] % 2 == 0) {
+        pares += 1;
+        suma_pares += numeros[i];
+    } sino {
+        impares += 1;
+    }
+}
+
+suelta();
+suelta("Números: ", numeros);
+suelta("Pares:   ", pares);
+suelta("Impares: ", impares);
+suelta("Suma de los pares: ", suma_pares);

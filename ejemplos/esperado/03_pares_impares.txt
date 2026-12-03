@@ -1,0 +1,6 @@
+=== Clasificador de pares e impares ===
+Número 1 de 8: Número 2 de 8: Número 3 de 8: Número 4 de 8: Número 5 de 8: Número 6 de 8: Número 7 de 8: Epa, eso no es un número entero. Intenta otra vez: Número 8 de 8: 
+Números: [4, 7, -2, 15, 0, 8, 13, 6]
+Pares:   5
+Impares: 3
+Suma de los pares: 16

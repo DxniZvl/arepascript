@@ -1,0 +1,10 @@
+// Error de EJECUCIÓN: el índice depende de lo que escriba el usuario,
+// así que el compilador no lo puede saber antes. El programa lo detecta
+// al correr y dice en qué línea pasó.
+
+vaina dias = ["lunes", "martes", "miércoles", "jueves", "viernes"];
+vaina n: ta_completo;
+
+suelta_pegao("Número de día (1 a 5): ");
+agarra(n);
+suelta("Ese día es ", dias[n - 1]);

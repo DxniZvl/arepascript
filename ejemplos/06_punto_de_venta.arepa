@@ -1,0 +1,51 @@
+// ============================================================
+// 6. Mini punto de venta (arreglos paralelos)
+//
+// Dos arreglos del mismo tamaño: uno con los nombres de 5
+// productos y otro con sus precios. La posición i de los dos
+// arreglos habla del mismo producto. Se muestra el catálogo, el
+// usuario elige productos por su número (0 para terminar) y al
+// final se calcula el total a pagar.
+// ============================================================
+
+vaina productos = ["Pan", "Leche", "Huevos", "Café", "Azúcar"];
+vaina precios = [1.50, 2.00, 3.75, 4.50, 1.80];
+vaina cantidades: ta_completo[5];      // cuántas veces se llevó cada producto
+
+chamba mostrar_catalogo() {
+    suelta("------ Catálogo ------");
+    pa i desde 0 hasta largo(productos) - 1 {
+        suelta("  ", i + 1, ". ", productos[i], " ... ", plata(precios[i]));
+    }
+    suelta("  0. Terminar la compra");
+    suelta("----------------------");
+}
+
+vaina opcion = -1;
+vaina total = 0.0;
+
+suelta("=== Mini punto de venta ===");
+mostrar_catalogo();
+
+mientras (opcion != 0) {
+    suelta_pegao("Número del producto (0 para terminar): ");
+    agarra(opcion);
+    si (opcion >= 1 y opcion <= largo(productos)) {
+        vaina k = opcion - 1;           // el índice es el número menos 1
+        cantidades[k] += 1;
+        total += precios[k];
+        suelta("  + ", productos[k], " agregado. Total parcial: ", plata(total));
+    } sino si (opcion != 0) {
+        suelta("  Ese producto no existe. Elija del 1 al ", largo(productos), ".");
+    }
+}
+
+suelta();
+suelta("======= Factura =======");
+pa i desde 0 hasta largo(productos) - 1 {
+    si (cantidades[i] > 0) {
+        suelta("  ", cantidades[i], " x ", productos[i], " = ", plata(cantidades[i] * precios[i]));
+    }
+}
+suelta("Total a pagar: ", plata(total));
+suelta("¡Gracias por su compra!");

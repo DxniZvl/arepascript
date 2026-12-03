@@ -1,0 +1,46 @@
+// ============================================================
+// 1. Calculadora de calificaciones (promedio y aprobados)
+//
+// Pide las notas de N estudiantes, las guarda en un arreglo y
+// después lo recorre con un ciclo pa para calcular el promedio
+// general y contar cuántos aprobaron (nota >= 60) y cuántos no.
+// ============================================================
+
+pichirre N = 5;                     // cantidad de estudiantes
+pichirre NOTA_MINIMA: quebrao = 60; // de aquí para arriba se aprueba
+
+vaina notas: quebrao[N];
+vaina suma: quebrao = 0;
+vaina aprobados = 0;
+vaina reprobados = 0;
+
+suelta("=== Calculadora de calificaciones ===");
+suelta("Ingrese las notas de ", N, " estudiantes (de 0 a 100).");
+
+// 1) Llenar el arreglo con las notas
+pa i desde 0 hasta N - 1 {
+    suelta_pegao("Nota del estudiante ", i + 1, ": ");
+    agarra(notas[i]);
+    mientras (notas[i] < 0 o notas[i] > 100) {
+        suelta_pegao("  La nota tiene que estar entre 0 y 100. Otra vez: ");
+        agarra(notas[i]);
+    }
+}
+
+// 2) Recorrer el arreglo: sumar y contar aprobados / reprobados
+pa i desde 0 hasta N - 1 {
+    suma += notas[i];
+    si (notas[i] >= NOTA_MINIMA) {
+        aprobados += 1;
+    } sino {
+        reprobados += 1;
+    }
+}
+
+vaina promedio = suma / N;
+
+suelta();
+suelta("Notas ingresadas: ", notas);
+suelta("Promedio general: ", decimales(promedio, 2));
+suelta("Aprobados:  ", aprobados);
+suelta("Reprobados: ", reprobados);

@@ -1,0 +1,8 @@
+// Error de EJECUCIÓN: división entre cero con un dato del usuario.
+
+vaina total = 100;
+vaina personas: ta_completo;
+
+suelta_pegao("¿Entre cuántas personas se reparte? ");
+agarra(personas);
+suelta("A cada una le toca ", total / personas);

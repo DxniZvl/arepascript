@@ -1,0 +1,86 @@
+// ============================================================
+// 8. Extra: chambas (funciones), recursión y arreglos
+//
+// Muestra lo que el lenguaje puede hacer además de los 7
+// programas: chambas que se llaman a sí mismas, chambas que
+// reciben un arreglo y lo modifican (ordenamiento burbuja),
+// y todos los tipos de dato.
+// ============================================================
+
+// n! = n * (n - 1)!   (recursión)
+chamba factorial(n: ta_completo): ta_completo {
+    si (n <= 1) {
+        devuelve 1;
+    }
+    devuelve n * factorial(n - 1);
+}
+
+chamba fibonacci(n: ta_completo): ta_completo {
+    si (n < 2) {
+        devuelve n;
+    }
+    devuelve fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+chamba es_primo(n: ta_completo): si_o_no {
+    si (n < 2) {
+        devuelve nada_que_ver;
+    }
+    vaina d = 2;
+    mientras (d * d <= n) {
+        si (n % d == 0) {
+            devuelve nada_que_ver;
+        }
+        d += 1;
+    }
+    devuelve chevere;
+}
+
+// Los arreglos se pasan por referencia: la chamba ordena el arreglo original.
+chamba ordenar(a: ta_completo[]) {
+    pa i desde 0 hasta largo(a) - 2 {
+        pa j desde 0 hasta largo(a) - 2 - i {
+            si (a[j] > a[j + 1]) {
+                vaina aux = a[j];
+                a[j] = a[j + 1];
+                a[j + 1] = aux;
+            }
+        }
+    }
+}
+
+chamba promedio(a: ta_completo[]): quebrao {
+    vaina suma = 0;
+    pa i desde 0 hasta largo(a) - 1 {
+        suma += a[i];
+    }
+    devuelve suma / a_quebrao(largo(a));
+}
+
+suelta("=== Chambas y recursión ===");
+pa n desde 0 hasta 10 {
+    suelta(n, "! = ", factorial(n), "    fibonacci(", n, ") = ", fibonacci(n));
+}
+
+suelta_pegao("Primos hasta 50:");
+pa n desde 1 hasta 50 {
+    si (es_primo(n)) {
+        suelta_pegao(" ", n);
+    }
+}
+suelta();
+
+vaina datos = [34, 12, 89, 5, 67, 23, 91, 4, 50, 18];
+suelta("Antes de ordenar:  ", datos);
+ordenar(datos);
+suelta("Después de ordenar: ", datos);
+suelta("Promedio: ", promedio(datos), " (", decimales(promedio(datos), 1), ")");
+
+// todos los tipos de dato
+vaina inicial: letra = 'A';
+vaina activo = chevere;
+vaina pi: quebrao = 3.14159;
+vaina entero = a_completo(pi);
+suelta("letra: ", inicial, "   si_o_no: ", activo, "   no activo: ", no activo);
+suelta("quebrao: ", pi, "   a_completo(pi): ", entero, "   7 / 2 = ", 7 / 2, "   7.0 / 2 = ", 7.0 / 2);
+suelta("plata(1234567.891) = ", plata(1234567.891), "   mayusculas: ", mayusculas("arepa"));

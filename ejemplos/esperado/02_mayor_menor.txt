@@ -1,0 +1,4 @@
+=== Buscador de mayor y menor ===
+Arreglo: [34, 12, 89, 5, 67, 23, 91, 4, 50, 18]
+Número mayor: 91 (índice 6)
+Número menor: 4 (índice 7)

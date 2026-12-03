@@ -1,0 +1,67 @@
+=== Cajero Automático Arepascript ===
+Ingrese su PIN de 4 dígitos:   PIN incorrecto.
+  Le quedan 2 intento(s).
+Ingrese su PIN de 4 dígitos: ¡Bienvenido!
+
+========= MENÚ =========
+1. Consultar saldo
+2. Depositar dinero
+3. Retirar dinero
+4. Salir
+Elija una opción: Su saldo actual es: $1,000.00
+
+========= MENÚ =========
+1. Consultar saldo
+2. Depositar dinero
+3. Retirar dinero
+4. Salir
+Elija una opción: Monto a depositar: Error: el depósito tiene que ser mayor que cero.
+
+========= MENÚ =========
+1. Consultar saldo
+2. Depositar dinero
+3. Retirar dinero
+4. Salir
+Elija una opción: Monto a depositar: Depósito exitoso. Nuevo saldo: $1,250.75
+
+========= MENÚ =========
+1. Consultar saldo
+2. Depositar dinero
+3. Retirar dinero
+4. Salir
+Elija una opción: Monto a retirar: Error: fondos insuficientes. Su saldo es $1,250.75.
+
+========= MENÚ =========
+1. Consultar saldo
+2. Depositar dinero
+3. Retirar dinero
+4. Salir
+Elija una opción: Monto a retirar: Error: el retiro tiene que ser mayor que cero.
+
+========= MENÚ =========
+1. Consultar saldo
+2. Depositar dinero
+3. Retirar dinero
+4. Salir
+Elija una opción: Monto a retirar: Retire su dinero. Nuevo saldo: $950.75
+
+========= MENÚ =========
+1. Consultar saldo
+2. Depositar dinero
+3. Retirar dinero
+4. Salir
+Elija una opción: Opción no válida: elija del 1 al 4.
+
+========= MENÚ =========
+1. Consultar saldo
+2. Depositar dinero
+3. Retirar dinero
+4. Salir
+Elija una opción: Su saldo actual es: $950.75
+
+========= MENÚ =========
+1. Consultar saldo
+2. Depositar dinero
+3. Retirar dinero
+4. Salir
+Elija una opción: Gracias por usar el cajero. ¡Chao, pana!

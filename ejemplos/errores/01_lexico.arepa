@@ -1,0 +1,8 @@
+// Errores LÉXICOS: caracteres o palabras que el lenguaje no reconoce.
+// El compilador los reporta todos de una vez, con línea y columna.
+
+vaina año = 2026;                   // la ñ no se puede usar en nombres
+vaina precio = 12abc;               // número mal formado
+vaina correo = "ana@correo.com;     // texto sin cerrar
+vaina ok = chevere && chevere;      // && es de C, aquí se usa 'y'
+vaina x = 5 @ 3;                    // carácter que no existe en el lenguaje

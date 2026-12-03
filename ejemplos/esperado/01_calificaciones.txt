@@ -1,0 +1,7 @@
+=== Calculadora de calificaciones ===
+Ingrese las notas de 5 estudiantes (de 0 a 100).
+Nota del estudiante 1: Nota del estudiante 2: Nota del estudiante 3: Nota del estudiante 4: Nota del estudiante 5:   La nota tiene que estar entre 0 y 100. Otra vez: 
+Notas ingresadas: [80.0, 55.0, 90.0, 59.5, 60.0]
+Promedio general: 68.90
+Aprobados:  3
+Reprobados: 2

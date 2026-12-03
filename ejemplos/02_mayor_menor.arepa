@@ -1,0 +1,31 @@
+// ============================================================
+// 2. Buscador de número mayor y menor
+//
+// Recorre un arreglo de 10 números con un ciclo pa y encuentra
+// el más grande y el más pequeño, y en qué posición (índice)
+// está cada uno. Sin usar funciones como max() o min().
+// ============================================================
+
+vaina numeros = [34, 12, 89, 5, 67, 23, 91, 4, 50, 18];
+
+// Se empieza suponiendo que el primero es el mayor y el menor.
+vaina mayor = numeros[0];
+vaina pos_mayor = 0;
+vaina menor = numeros[0];
+vaina pos_menor = 0;
+
+pa i desde 1 hasta largo(numeros) - 1 {
+    si (numeros[i] > mayor) {
+        mayor = numeros[i];
+        pos_mayor = i;
+    }
+    si (numeros[i] < menor) {
+        menor = numeros[i];
+        pos_menor = i;
+    }
+}
+
+suelta("=== Buscador de mayor y menor ===");
+suelta("Arreglo: ", numeros);
+suelta("Número mayor: ", mayor, " (índice ", pos_mayor, ")");
+suelta("Número menor: ", menor, " (índice ", pos_menor, ")");

@@ -1,0 +1,15 @@
+// Errores SINTÁCTICOS: las palabras existen, pero están en mal orden.
+// Gracias a la recuperación en "modo pánico" se reportan varios a la vez.
+
+vaina edad: ta_completo = 20        // falta el ;
+suelta("Hola", edad;                // falta el )
+
+si edad > 18 {                      // la condición va entre paréntesis
+    suelta("mayor de edad");
+}
+
+si (edad = 18) {                    // = guarda; para comparar es ==
+    suelta("justo 18");
+}
+
+Vaina nombre = "Ana";               // las palabras del lenguaje van en minúscula

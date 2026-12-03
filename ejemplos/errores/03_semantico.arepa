@@ -1,0 +1,26 @@
+// Errores SEMÁNTICOS: el programa está bien escrito, pero no tiene sentido.
+
+pichirre PI = 3.1416;
+vaina edad: ta_completo = "veinte";     // tipo incorrecto
+vaina contador = 0;
+vaina contador = 1;                     // ya existe
+PI = 3;                                 // un pichirre no cambia
+suelta(contadr);                        // no existe (¿quisiste decir contador?)
+
+vaina numeros = [1, 2, 3];
+suelta(numeros[3]);                     // fuera del arreglo (0 a 2)
+
+si (contador) {                         // la condición debe ser si_o_no
+    suelta("hola" + 5);                 // no se suma texto con número
+}
+
+chamba doble(x: ta_completo): ta_completo {
+    devuelve x * 2.5;                   // devuelve quebrao, no ta_completo
+}
+
+chamba saludo(nombre: cuento): cuento {
+    suelta("Hola ", nombre);            // falta devolver un cuento
+}
+
+suelta(doble(1, 2));                    // doble recibe 1 dato, no 2
+ya_ta;                                  // ya_ta fuera de un ciclo

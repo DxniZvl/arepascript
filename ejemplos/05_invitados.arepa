@@ -1,0 +1,30 @@
+// ============================================================
+// 5. Buscador de invitados (búsqueda lineal)
+//
+// Tiene una lista de 7 invitados. Pide un nombre y lo busca con
+// un ciclo pa. Si está, muestra "Acceso permitido" y su número de
+// asiento (índice + 1); si no, "No se encuentra en la lista".
+// No importa si se escribe con mayúsculas o minúsculas.
+// ============================================================
+
+vaina invitados = ["Ana", "Luis", "María", "Carlos", "Sofía", "Pedro", "Valentina"];
+
+vaina nombre: cuento;
+vaina asiento = 0;          // 0 = todavía no se encontró
+
+suelta("=== Control de acceso al evento ===");
+suelta_pegao("Nombre del invitado: ");
+agarra(nombre);
+
+pa i desde 0 hasta largo(invitados) - 1 {
+    si (minusculas(invitados[i]) == minusculas(nombre)) {
+        asiento = i + 1;
+        ya_ta;              // ya lo encontramos: no hace falta seguir buscando
+    }
+}
+
+si (asiento != 0) {
+    suelta("Acceso permitido. Su asiento es el número ", asiento, ".");
+} sino {
+    suelta("No se encuentra en la lista.");
+}

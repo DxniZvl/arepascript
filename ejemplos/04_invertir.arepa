@@ -1,0 +1,35 @@
+// ============================================================
+// 4. Invertir el orden de un arreglo
+//
+// Pide 6 palabras (o números), las guarda en un arreglo y con un
+// ciclo pa llena un segundo arreglo al revés: el último pasa a
+// ser el primero. Al final muestra los dos arreglos.
+// ============================================================
+
+pichirre N = 6;
+
+vaina original: cuento[N];
+vaina invertido: cuento[N];
+
+suelta("=== Invertir un arreglo ===");
+suelta("Escriba ", N, " palabras o números:");
+pa i desde 0 hasta N - 1 {
+    suelta_pegao("  Elemento ", i + 1, ": ");
+    agarra(original[i]);
+}
+
+// La posición i del invertido es la posición (N - 1 - i) del original.
+pa i desde 0 hasta N - 1 {
+    invertido[i] = original[N - 1 - i];
+}
+
+suelta();
+suelta("Original:  ", original);
+suelta("Invertido: ", invertido);
+
+// También se puede recorrer al revés con un paso negativo:
+suelta_pegao("Recorrido de atrás para adelante:");
+pa i desde N - 1 hasta 0 paso -1 {
+    suelta_pegao(" ", original[i]);
+}
+suelta();

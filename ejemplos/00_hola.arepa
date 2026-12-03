@@ -1,0 +1,9 @@
+// 0. Hola mundo en Arepascript
+// Lo mínimo para ver que el compilador funciona.
+
+vaina nombre: cuento;
+
+suelta("¡Epa, chamo! Bienvenido a Arepascript.");
+suelta_pegao("¿Cómo te llamas? ");
+agarra(nombre);
+suelta("Qué más pues, ", nombre, ". ¡Vamos a programar!");

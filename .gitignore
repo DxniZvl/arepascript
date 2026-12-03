@@ -1,0 +1,8 @@
+salida/
+__pycache__/
+*.pyc
+*.exe
+*.obj
+*.o
+.vscode/
+.idea/

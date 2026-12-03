@@ -1,0 +1,4 @@
+Número de día (1 a 5): 
+--- error ---
+
+Error de ejecución en la línea 10: Epa, te saliste del arreglo 'dias': la posición 8 no existe (tiene 5 elementos, del 0 al 4).

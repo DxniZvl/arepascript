@@ -1,0 +1,7 @@
+=== Cajero Automático Arepascript ===
+Ingrese su PIN de 4 dígitos:   El PIN debe tener exactamente 4 dígitos.
+  Le quedan 2 intento(s).
+Ingrese su PIN de 4 dígitos:   PIN incorrecto.
+  Le quedan 1 intento(s).
+Ingrese su PIN de 4 dígitos:   El PIN debe tener exactamente 4 dígitos.
+Cuenta bloqueada: se acabaron los 3 intentos.

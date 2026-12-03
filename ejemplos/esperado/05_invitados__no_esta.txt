@@ -1,0 +1,2 @@
+=== Control de acceso al evento ===
+Nombre del invitado: No se encuentra en la lista.

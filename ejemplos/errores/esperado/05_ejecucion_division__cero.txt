@@ -1,0 +1,4 @@
+¿Entre cuántas personas se reparte? 
+--- error ---
+
+Error de ejecución en la línea 8: Epa, no se puede dividir entre cero.

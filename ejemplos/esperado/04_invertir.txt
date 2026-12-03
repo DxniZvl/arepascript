@@ -1,0 +1,6 @@
+=== Invertir un arreglo ===
+Escriba 6 palabras o números:
+  Elemento 1:   Elemento 2:   Elemento 3:   Elemento 4:   Elemento 5:   Elemento 6: 
+Original:  [arepa, cachapa, 42, tequeño, pabellón, 7.5]
+Invertido: [7.5, pabellón, tequeño, 42, cachapa, arepa]
+Recorrido de atrás para adelante: 7.5 pabellón tequeño 42 cachapa arepa
